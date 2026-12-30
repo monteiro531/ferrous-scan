@@ -1,0 +1,8 @@
+/target
+**/*.rs.bk
+*.pdb
+*.exe
+*.msi
+.vscode/
+.idea/
+Thumbs.db
